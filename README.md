@@ -19,14 +19,14 @@
 5. 在Build and deployment中选择从分支部署，分支选择`main`，目录选择`/(root)`并保存。
 6. 等待GitHub Pages显示部署完成。
 7. 打开以下页面实际测试：
-   - `https://你的用户名.github.io/dicecraftworkshop-support/privacy/`
-   - `https://你的用户名.github.io/dicecraftworkshop-support/support/`
-8. 将项目商店资料中的`GITHUB_USERNAME`替换为真实GitHub用户名。
-9. 把最终公开URL填入App Store Connect的Privacy Policy URL与Support URL，并同步更新项目发布文档。
+   - `https://yuangc03.github.io/dicecraftworkshop-support/privacy/`
+   - `https://yuangc03.github.io/dicecraftworkshop-support/support/`
+8. 把最终公开URL填入App Store Connect的Privacy Policy URL与Support URL，并同步更新项目发布文档。
 
 当前项目中的候选占位地址不是已上线网址：
 
-- `https://GITHUB_USERNAME.github.io/dicecraftworkshop-support/privacy/`
-- `https://GITHUB_USERNAME.github.io/dicecraftworkshop-support/support/`
+- 首页：`https://yuangc03.github.io/dicecraftworkshop-support/`
+- 隐私政策：`https://yuangc03.github.io/dicecraftworkshop-support/privacy/`
+- 技术支持：`https://yuangc03.github.io/dicecraftworkshop-support/support/`
 
 请勿在确认页面已公开可访问前向App Store提交这些地址。
